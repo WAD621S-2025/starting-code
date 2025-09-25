@@ -113,7 +113,10 @@ p {
 }
 
 .card-img {
-  /* TODO: Add card image styles */
+  width: 200px;
+  height: 150px;
+  /* TODO: Ad
+  d card image styles */
   /* HINT: Set width, height, and object-fit */
 }
 
