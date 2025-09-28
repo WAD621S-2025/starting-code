@@ -87,764 +87,1306 @@ p {
 .dark-theme .form-input,
 .dark-theme .form-select,
 .dark-theme .form-textarea {
-  /* TODO: Add dark theme form control styles */
+ background-color: #1e1e1e;   
+  color: #f0f0f0;             
+  border: 1px solid #444;     
+  padding: 0.5rem;
+  border-radius: 4px;/* TODO: Add dark theme form control styles */
   /* HINT: Use background-color, color, and border-color */
 }
 
 .dark-theme .table th {
-  /* TODO: Add dark theme table header styles */
+ background-color: #2a2a2a;  
+  color: #f0f0f0;             
+  border-bottom: 1px solid #444; 
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600; /* TODO: Add dark theme table header styles */
   /* HINT: Use background-color */
 }
 
 .dark-theme .code-editor {
-  /* TODO: Add dark theme code editor styles */
+ background-color: #1e1e1e;  
+  color: #dcdcdc;            
+  border: 1px solid #333;     
+  font-family: 'Fira Code', monospace;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow: auto;
+  white-space: pre; /* TODO: Add dark theme code editor styles */
   /* HINT: Use background-color */
 }
 
 /* Card Styles */
 .card {
-  /* TODO: Add card styles */
+  background-color: #ffffff;       
+  border-radius: 8px;             
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 1rem;
+  margin: 1rem 0; /* TODO: Add card styles */
   /* HINT: Use background-color, border-radius, box-shadow, transition */
 }
 
 .card:hover {
-  /* TODO: Add hover styles for card */
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); /* TODO: Add hover styles for card */
   /* HINT: Use transform and box-shadow */
 }
 
 .card-img {
-  /* TODO: Add card image styles */
+width: 100%;              
+  height: 200px;           
+  object-fit: cover;       
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: block;  /* TODO: Add card image styles */
   /* HINT: Set width, height, and object-fit */
 }
 
 .card-content {
-  /* TODO: Add card content styles */
+ padding: 1rem;              
+  color: #333;               
+  font-size: 1rem;          
+  line-height: 1.5;   /* TODO: Add card content styles */
   /* HINT: Add padding */
 }
 
 .card-title {
-  /* TODO: Add card title styles */
+ font-size: medium;
+ margin-top: 0.5rem;
+ color: #333; /* TODO: Add card title styles */
   /* HINT: Set font-size, margin, and color */
 }
 
 .card-text {
-  /* TODO: Add card text styles */
+ color:#333;
+ margin: 0.5rem 0;
   /* HINT: Set color and margin */
 }
 
 /* Button Styles */
 .btn {
-  /* TODO: Add button styles */
+ display: inline-block;
+ padding: 0.5rem 1rem;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: var(--transition);
+  
   /* HINT: Use display, padding, background-color, color, border, border-radius, cursor, transition */
 }
 
 .btn:hover {
-  /* TODO: Add button hover styles */
+ background-color:#212529; /* TODO: Add button hover styles */
   /* HINT: Change background-color */
 }
 
 .btn-success {
-  /* TODO: Add success button styles */
+ background-color: green; /* TODO: Add success button styles */
   /* HINT: Change background-color */
 }
 
 .btn-warning {
-  /* TODO: Add warning button styles */
+ background-color: red; /* TODO: Add warning button styles */
   /* HINT: Change background-color */
 }
 
 .btn-info {
-  /* TODO: Add info button styles */
+ background-color: cadetblue; /* TODO: Add info button styles */
   /* HINT: Change background-color */
 }
 
 .btn-outline {
-  /* TODO: Add outline button styles */
+  background-color: transparent; 
+  border: 1px solid currentColor;
+  color: var(--primary); /* TODO: Add outline button styles */
   /* HINT: Transparent background with border and specific text color */
 }
 
 .btn-outline:hover {
-  /* TODO: Add hover styles for outline button */
+ background-color: #1e1e1e; 
+ color: var(--white);
   /* HINT: Change background-color and text color */
 }
 
 .btn-group {
+ display: flex;
+ gap: 0.5rem;
   /* TODO: Add button group styles */
   /* HINT: Use display and gap */
 }
 
 /* Chip Styles */
 .chips-container {
-  /* TODO: Add chips container styles */
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.5rem; 
+ margin: 1rem 0;
   /* HINT: Use display, flex-wrap, gap, and margin */
 }
 
 .chip {
+ display: flex;
+  align-items: center;
+  padding: 0.3rem 0.6rem;
+  background-color: var(--light-gray);
+  border-radius: 16px;
+  font-size: 0.9rem;
+  color: var(--dark);
+  cursor: pointer;
+  
   /* TODO: Add chip styles */
   /* HINT: Use display, align-items, padding, background-color, border-radius, font-size, color, and cursor */
 }
 
 .chip.active {
-  /* TODO: Add active chip styles */
+ background-color: var(--primary); /* TODO: Add active chip styles */
   /* HINT: Change background-color and color */
 }
 
-.chip i {
-  /* TODO: Add icon styles within chips */
-  /* HINT: Use margin-right */
-}
-
 .chip .close {
+  margin-left: 0.4rem;
+  cursor: pointer;
+  font-weight: bold;
   /* TODO: Add close button styles within chips */
   /* HINT: Use margin-left, cursor, and font-weight */
 }
 
+
+
 /* Slider Styles */
 .slider-container {
+  margin: 1rem 0;
   /* TODO: Add slider container styles */
   /* HINT: Use margin */
 }
 
 .slider {
+  appearance: button;
+  width: 100%;
+  height: 6px;
+  border-radius: 4px;
+  background: var(--light-gray);
+  outline: none;
   /* TODO: Add slider styles */
   /* HINT: Use appearance, width, height, border-radius, background, and outline */
 }
 
 .slider::-webkit-slider-thumb {
+  appearance: button;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--primary);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
   /* TODO: Add slider thumb styles */
   /* HINT: Use appearance, width, height, border-radius, background, cursor, and transition */
 }
 
 .slider::-webkit-slider-thumb:hover {
+  background: var(--primary-dark);
+  transform: scale(1.2);
   /* TODO: Add hover styles for slider thumb */
   /* HINT: Use background and transform */
 }
 
 .slider-value {
+  text-align: center;
+  font-weight: bold;
+  color: var(--dark);
   /* TODO: Add slider value styles */
   /* HINT: Use text-align, font-weight, and color */
 }
 
 /* Switch Styles */
 .switch-container {
+  display: flex;
+  align-items: center;
+  margin: 1rem 0;
   /* TODO: Add switch container styles */
   /* HINT: Use display, align-items, and margin */
 }
 
 .switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+  margin-right: 0.5rem;
   /* TODO: Add switch styles */
   /* HINT: Use position, display, width, height, and margin-right */
 }
 
 .switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
   /* TODO: Add switch input styles */
   /* HINT: Use opacity, width, and height */
 }
 
 .slider-round {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--light-gray);
+  transition: 0.4s;
+  border-radius: 20px;
   /* TODO: Add slider round styles */
   /* HINT: Use position, cursor, top/left/right/bottom properties, background-color, transition, and border-radius */
 }
 
 .slider-round:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
   /* TODO: Add slider round before element styles */
   /* HINT: Use position, content, height, width, left, bottom, background-color, transition, and border-radius */
 }
 
 input:checked + .slider-round {
+  background-color: var(--primary);
   /* TODO: Add checked slider round styles */
   /* HINT: Change background-color */
 }
 
 input:checked + .slider-round:before {
+  transform: translateX(20px);
   /* TODO: Add checked slider round before element styles */
   /* HINT: Use transform with translateX */
 }
 
+
 /* List Styles */
 .list {
+  list-style-type: none;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   /* TODO: Add list styles */
   /* HINT: Use list-style-type, background-color, border-radius, overflow, and box-shadow */
 }
 
 .list-item {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--light-gray);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
   /* TODO: Add list item styles */
   /* HINT: Use padding, border-bottom, display, align-items, cursor, and transition */
 }
 
 .list-item:last-child {
+  border-bottom: none;
   /* TODO: Add styles for last list item */
   /* HINT: Remove border-bottom */
 }
 
 .list-item:hover {
+  background-color: var(--light-gray);
   /* TODO: Add hover styles for list items */
   /* HINT: Change background-color */
 }
 
 .list-item i {
+  margin-right: 0.5rem;
+  color: var(--primary);
   /* TODO: Add icon styles in list items */
   /* HINT: Use margin-right and color */
 }
 
 .list-item .avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  object-fit: cover;
   /* TODO: Add avatar styles in list items */
   /* HINT: Use width, height, border-radius, margin-right, and object-fit */
 }
 
 /* Form Styles */
 .form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
   /* TODO: Add form group styles */
   /* HINT: Add margin-bottom */
 }
 
 .form-label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  color: var(--dark);
+  font-size: 0.95rem;
   /* TODO: Add form label styles */
   /* HINT: Use display, margin, and font-weight */
 }
 
 .form-input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: #fff;
   /* TODO: Add form input styles */
   /* HINT: Use width, padding, border, border-radius, font-size, transition */
 }
 
 .form-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(10,102,194,0.06);
   /* TODO: Add focus styles for form inputs */
   /* HINT: Use outline, border-color, and box-shadow */
 }
 
 .form-select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  background-color: #fff;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
   /* TODO: Add form select styles */
   /* HINT: Similar to form-input, with additional background-color */
 }
 
 .form-textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  min-height: 120px;
+  resize: vertical;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
   /* TODO: Add textarea styles */
   /* HINT: Similar to form-input, with additional min-height and resize properties */
 }
 
 /* Table Styles */
 .table-container {
+  overflow-x: auto;
+  margin: 1rem 0;
   /* TODO: Add table container styles */
   /* HINT: Use overflow-x and margin */
 }
 
 .table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  margin: 0;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
   /* TODO: Add table styles */
   /* HINT: Use width, border-collapse, border-spacing */
 }
 
 .table th,
 .table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--light-gray);
+  vertical-align: middle;
   /* TODO: Add table cell styles */
   /* HINT: Use padding, text-align, border-bottom */
 }
 
 .table th {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  cursor: default;
+  position: sticky;
+  top: 0;
+  z-index: 1;
   /* TODO: Add table header styles */
   /* HINT: Use background-color, font-weight, cursor */
 }
 
 .table th:hover {
+  background: color-mix(in srgb, var(--primary) 85%, black 5%);
   /* TODO: Add hover styles for table headers */
   /* HINT: Change background-color */
 }
 
 .table tr {
+  transition: background-color 0.18s ease;
   /* TODO: Add table row styles */
   /* HINT: Use transition */
 }
 
 .table tr:hover {
+  background: rgba(0,0,0,0.03);
   /* TODO: Add hover styles for table rows */
   /* HINT: Change background-color with rgba for transparency */
 }
 
 /* Badge Styles */
 .badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-left: 0.25rem;
+  line-height: 1;
   /* TODO: Add badge styles */
   /* HINT: Use display, padding, border-radius, font-size, font-weight, and margin-left */
 }
 
 .badge-primary {
+  background: var(--primary);
+  color: #fff;
   /* TODO: Add primary badge styles */
   /* HINT: Use background-color and color */
 }
 
 .badge-success {
+  background: var(--success);
+  color: #fff;
   /* TODO: Add success badge styles */
   /* HINT: Use background-color and color */
 }
 
 .badge-warning {
+  background: var(--warning);
+  color: #111;
   /* TODO: Add warning badge styles */
   /* HINT: Use background-color and color */
 }
 
 /* Alert Styles */
 .alert {
+  padding: 1rem;
+  border-radius: 6px;
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  font-weight: 600;
   /* TODO: Add alert styles */
   /* HINT: Use padding, border-radius, margin-bottom, display, align-items, and justify-content */
 }
 
 .alert i {
+  margin-right: 0.5rem;
+  font-size: 1.15rem;
   /* TODO: Add icon styles in alerts */
   /* HINT: Use margin-right and font-size */
 }
 
 .alert-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   /* TODO: Add alert content styles */
   /* HINT: Use display and align-items */
 }
 
 .alert-close {
+  margin-left: auto;
+  cursor: pointer;
+  font-weight: 700;
+  background: transparent;
+  border: none;
+  font-size: 1rem;
   /* TODO: Add alert close button styles */
   /* HINT: Use cursor and font-weight */
 }
 
 .alert-success {
+  background: var(--success-light, #e6fbf0);
+  color: var(--success-dark, #1f7a3a);
+  border-left: 4px solid var(--success);
   /* TODO: Add success alert styles */
   /* HINT: Use background-color, color, and border-left */
 }
 
 .alert-warning {
+  background: var(--warning-light, #fff8e6);
+  color: var(--warning-dark, #6b4b00);
+  border-left: 4px solid var(--warning);
   /* TODO: Add warning alert styles */
   /* HINT: Use background-color, color, and border-left */
 }
 
 .alert-info {
+  background: var(--info-light, #eaf6ff);
+  color: var(--info-dark, #0b4f8a);
+  border-left: 4px solid var(--info, #1e90ff);
   /* TODO: Add info alert styles */
   /* HINT: Use background-color, color, and border-left */
 }
 
 /* Navigation Styles */
 .nav {
+  display: flex;
+  gap: 0.5rem;
+  background-color: transparent;
+  border-radius: 8px;
+  overflow: visible;
+  padding: 0.25rem;
+  margin-bottom: 1rem;
   /* TODO: Add navigation styles */
   /* HINT: Use display, background-color, border-radius, overflow, and margin-bottom */
 }
 
 .nav-item {
+  padding: 0.5rem 0.75rem;
+  color: var(--dark);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.16s ease, color 0.16s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   /* TODO: Add navigation item styles */
   /* HINT: Use padding, color, text-decoration, transition */
 }
 
 .nav-item:hover {
+  background-color: rgba(0,0,0,0.04);
   /* TODO: Add hover styles for nav items */
   /* HINT: Change background-color */
 }
 
 .nav-item.active {
+  background-color: var(--primary);
+  color: #fff;
+  font-weight: 700;
   /* TODO: Add styles for active nav item */
   /* HINT: Use background-color and font-weight */
 }
 
 /* Progress Bar Styles */
 .progress {
+  height: 12px;
+  background-color: var(--light-gray);
+  border-radius: 999px;
+  margin: 0.75rem 0;
+  overflow: hidden;
   /* TODO: Add progress bar container styles */
   /* HINT: Use height, background-color, border-radius, margin, and overflow */
 }
 
 .progress-bar {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+  width: 0%;
   /* TODO: Add progress bar styles */
   /* HINT: Use height, border-radius, and transition */
 }
 
 .progress-primary {
+  background: var(--primary);
   /* TODO: Add primary progress bar styles */
   /* HINT: Use background-color */
 }
 
 .progress-success {
+  background: var(--success);
   /* TODO: Add success progress bar styles */
   /* HINT: Use background-color */
 }
 
 /* Pagination Styles */
 .pagination {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  gap: 0.4rem;
+  align-items: center;
   /* TODO: Add pagination styles */
   /* HINT: Use display, list-style, padding, and margin */
 }
 
 .page-item {
+  margin-right: 0;
   /* TODO: Add page item styles */
   /* HINT: Use margin-right */
 }
 
 .page-link {
+  display: inline-block;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  color: var(--dark);
+  text-decoration: none;
+  transition: background-color 0.18s ease, color 0.18s ease;
+  cursor: pointer;
   /* TODO: Add page link styles */
   /* HINT: Use display, padding, border, border-radius, color, text-decoration, transition, and cursor */
 }
 
 .page-link:hover {
+  background-color: rgba(0,0,0,0.04);
   /* TODO: Add hover styles for page links */
   /* HINT: Change background-color */
 }
 
 .page-item.active .page-link {
+  background-color: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
   /* TODO: Add styles for active page link */
   /* HINT: Use background-color, color, and border-color */
 }
 
 /* Breadcrumb Styles */
 .breadcrumb {
+  display: flex;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0.5rem 0;
+  gap: 0.5rem;
+  align-items: center;
   /* TODO: Add breadcrumb styles */
   /* HINT: Use display, list-style, padding, and margin */
 }
 
 .breadcrumb-item {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: var(--dark);
   /* TODO: Add breadcrumb item styles */
   /* HINT: Use display and align-items */
 }
 
 .breadcrumb-item:not(:last-child)::after {
+  content: "/";
+  margin: 0 0.5rem;
+  color: rgba(0,0,0,0.4);
   /* TODO: Add separator for breadcrumb items */
   /* HINT: Use content, margin, and color */
 }
 
 .breadcrumb-link {
+  color: var(--primary);
+  text-decoration: none;
+  cursor: pointer;
   /* TODO: Add breadcrumb link styles */
   /* HINT: Use color, text-decoration, and cursor */
 }
 
 .breadcrumb-link:hover {
+  text-decoration: underline;
   /* TODO: Add hover styles for breadcrumb links */
   /* HINT: Add text-decoration */
 }
 
 .breadcrumb-item.active {
+  color: rgba(0,0,0,0.6);
   /* TODO: Add styles for active breadcrumb item */
   /* HINT: Use color */
 }
 
 /* Modal Styles */
 .modal {
+  display: none; /* toggled via JS */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.45);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
   /* TODO: Add modal styles */
   /* HINT: Use display, position, top/left, width, height, background-color, z-index, justify-content, and align-items */
 }
 
 .modal-content {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 720px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
   /* TODO: Add modal content styles */
   /* HINT: Use background-color, border-radius, width, max-width, padding, and box-shadow */
 }
 
 .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  gap: 0.75rem;
   /* TODO: Add modal header styles */
   /* HINT: Use display, justify-content, align-items, and margin-bottom */
 }
 
 .modal-title {
+  font-size: 1.125rem;
+  color: var(--dark);
+  font-weight: 700;
   /* TODO: Add modal title styles */
   /* HINT: Use font-size and color */
 }
 
 .modal-close {
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: var(--dark);
+  padding: 0.25rem;
   /* TODO: Add modal close button styles */
   /* HINT: Use background, border, font-size, cursor, and color */
 }
 
 /* Tooltip Styles */
 .tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted transparent;
+  cursor: default;
   /* TODO: Add tooltip styles */
   /* HINT: Use position, display, border-bottom, and cursor */
 }
 
 .tooltip .tooltip-text {
+  visibility: hidden;
+  width: max-content;
+  max-width: 220px;
+  background-color: rgba(0,0,0,0.8);
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  position: absolute;
+  z-index: 20;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.16s ease, visibility 0.16s ease, transform 0.16s ease;
   /* TODO: Add tooltip text styles */
   /* HINT: Use visibility, width, background-color, color, text-align, border-radius, padding, position, z-index, bottom, left, margin-left, opacity, and transition */
 }
 
 .tooltip .tooltip-text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: rgba(0,0,0,0.8) transparent transparent transparent;
   /* TODO: Add tooltip arrow styles */
   /* HINT: Use content, position, top, left, margin-left, border-width, border-style, and border-color */
 }
 
 .tooltip:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(-50%) translateY(-4px);
   /* TODO: Add hover styles for tooltip */
   /* HINT: Change visibility and opacity */
 }
 
 /* Accordion Styles */
 .accordion {
+  margin: 1rem 0;
   /* TODO: Add accordion styles */
   /* HINT: Use margin */
 }
 
 .accordion-item {
+  border: 1px solid var(--light-gray);
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+  overflow: hidden;
   /* TODO: Add accordion item styles */
   /* HINT: Use border, border-radius, margin-bottom, and overflow */
 }
 
 .accordion-header {
+  padding: 0.75rem 1rem;
+  background-color: #fafafa;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
   /* TODO: Add accordion header styles */
   /* HINT: Use padding, background-color, cursor, display, justify-content, align-items, and font-weight */
 }
 
 .accordion-content {
+  padding: 0 1rem;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
   /* TODO: Add accordion content styles */
   /* HINT: Use padding, max-height, overflow, and transition */
 }
 
 .accordion-content.active {
+  padding: 0.75rem 1rem;
+  max-height: 1000px;
   /* TODO: Add styles for active accordion content */
   /* HINT: Use padding and max-height */
 }
 
 /* Tabs Styles */
 .tabs {
+  margin: 1rem 0;
   /* TODO: Add tabs container styles */
   /* HINT: Use margin */
 }
 
 .tab-header {
+  display: flex;
+  border-bottom: 1px solid var(--light-gray);
+  gap: 0.5rem;
   /* TODO: Add tab header styles */
   /* HINT: Use display and border-bottom */
 }
 
 .tab-link {
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+  transition: color 0.16s ease, border-bottom 0.16s ease;
+  border-bottom: 3px solid transparent;
+  color: var(--dark);
   /* TODO: Add tab link styles */
   /* HINT: Use padding, cursor, transition, and border-bottom */
 }
 
 .tab-link:hover {
+  color: var(--primary);
   /* TODO: Add hover styles for tab links */
   /* HINT: Change color */
 }
 
 .tab-link.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  font-weight: 700;
   /* TODO: Add styles for active tab link */
   /* HINT: Use color and border-bottom */
 }
 
 .tab-content {
+  padding: 0.75rem 0;
   /* TODO: Add tab content styles */
   /* HINT: Use padding */
 }
 
 .tab-pane {
+  display: none;
   /* TODO: Add tab pane styles */
   /* HINT: Use display property */
 }
 
 .tab-pane.active {
+  display: block;
   /* TODO: Add styles for active tab pane */
   /* HINT: Change display */
 }
 
 /* Dropdown Styles */
 .dropdown {
+  position: relative;
+  display: inline-block;
   /* TODO: Add dropdown styles */
   /* HINT: Use position and display */
 }
 
 .dropdown-toggle {
+  padding: 0.45rem 0.75rem;
+  background-color: #fff;
+  color: var(--dark);
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   /* TODO: Add dropdown toggle styles */
   /* HINT: Use padding, background-color, color, border, border-radius, cursor, display, and align-items */
 }
 
 .dropdown-toggle::after {
+  content: "▾";
+  margin-left: 0.4rem;
+  font-size: 0.85rem;
   /* TODO: Add dropdown toggle indicator */
   /* HINT: Use content, margin-left, and font-size */
 }
 
 .dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  min-width: 160px;
+  z-index: 60;
+  display: none;
+  padding: 0.3rem 0;
   /* TODO: Add dropdown menu styles */
   /* HINT: Use position, top, left, background-color, border-radius, box-shadow, min-width, z-index, and display */
 }
 
 .dropdown-menu.show {
+  display: block;
   /* TODO: Add styles for visible dropdown menu */
   /* HINT: Change display */
 }
 
 .dropdown-item {
+  padding: 0.5rem 0.75rem;
+  display: block;
+  color: var(--dark);
+  text-decoration: none;
+  transition: background-color 0.16s ease;
+  cursor: pointer;
   /* TODO: Add dropdown item styles */
   /* HINT: Use padding, display, color, text-decoration, and transition */
 }
 
 .dropdown-item:hover {
+  background-color: rgba(0,0,0,0.03);
   /* TODO: Add hover styles for dropdown items */
   /* HINT: Change background-color */
 }
 
 /* Toast Styles */
 .toast-container {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
   /* TODO: Add toast container styles */
   /* HINT: Use position, bottom, right, and z-index */
 }
 
 .toast {
+  padding: 0.75rem 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 260px;
+  transform: translateY(8px);
+  opacity: 0;
+  transition: transform 0.28s ease, opacity 0.28s ease;
   /* TODO: Add toast styles */
   /* HINT: Use padding, background-color, border-radius, box-shadow, margin-bottom, display, align-items, justify-content, min-width, transform, opacity, and transition */
 }
 
 .toast.show {
+  transform: translateY(0);
+  opacity: 1;
   /* TODO: Add styles for visible toast */
   /* HINT: Use transform and opacity */
 }
 
 .toast-success {
+  border-left: 4px solid var(--success);
   /* TODO: Add success toast styles */
   /* HINT: Use border-left */
 }
 
 .toast-warning {
+  border-left: 4px solid var(--warning);
   /* TODO: Add warning toast styles */
   /* HINT: Use border-left */
 }
 
 .toast-close {
+  cursor: pointer;
+  font-weight: 700;
+  margin-left: 0.75rem;
+  background: transparent;
+  border: none;
   /* TODO: Add toast close button styles */
   /* HINT: Use cursor and font-weight */
 }
 
 /* Code Editor Styles */
 .code-editor {
+  background-color: #0f1724;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  font-family: "Source Code Pro", Menlo, Monaco, monospace;
+  color: #e6eef6;
+  overflow-x: auto;
+  font-size: 0.95rem;
   /* TODO: Add code editor styles */
   /* HINT: Use background-color, border-radius, padding, margin, font-family, color, and overflow-x */
 }
 
-.code-comment {
-  /* TODO: Add code comment styles */
-  /* HINT: Use color */
-}
-
-.code-selector {
-  /* TODO: Add code selector styles */
-  /* HINT: Use color */
-}
-
-.code-property {
-  /* TODO: Add code property styles */
-  /* HINT: Use color */
-}
-
-.code-value {
-  /* TODO: Add code value styles */
-  /* HINT: Use color */
-}
+.code-comment { color: #6b7280; /* TODO: Add code comment styles */ /* HINT: Use color */ }
+.code-selector { color: #7dd3fc; /* TODO: Add code selector styles */ /* HINT: Use color */ }
+.code-property { color: #fca5a5; /* TODO: Add code property styles */ /* HINT: Use color */ }
+.code-value { color: #a7f3d0; /* TODO: Add code value styles */ /* HINT: Use color */ }
 
 /* Theme Selector */
 .theme-selector {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 600;
+  display: flex;
+  gap: 0.5rem;
   /* TODO: Add theme selector styles */
   /* HINT: Use position, top, right, and z-index */
 }
 
 .theme-btn {
+  padding: 0.4rem 0.6rem;
+  background-color: #fff;
+  color: var(--dark);
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
   /* TODO: Add theme button styles */
   /* HINT: Use padding, background-color, color, border, border-radius, and cursor */
 }
 
 /* Animation Classes */
 .fade-in {
+  animation: fadeIn 0.36s ease both;
   /* TODO: Add fade-in animation */
   /* HINT: Use animation property */
 }
 
 .slide-in {
+  animation: slideIn 0.36s cubic-bezier(.2,.8,.2,1) both;
   /* TODO: Add slide-in animation */
   /* HINT: Use animation property */
 }
 
 .bounce {
+  animation: bounceIn 0.6s ease both;
   /* TODO: Add bounce animation */
   /* HINT: Use animation property */
 }
 
 @keyframes fadeIn {
-  /* TODO: Add fadeIn keyframes */
-  /* HINT: Define from and to states with opacity */
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes slideIn {
-  /* TODO: Add slideIn keyframes */
-  /* HINT: Define from and to states with transform and opacity */
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
 }
 
-@keyframes bounce {
-  /* TODO: Add bounce keyframes */
-  /* HINT: Define keyframe percentages with transform */
+@keyframes bounceIn {
+  0% { transform: scale(.95); opacity: 0; }
+  60% { transform: scale(1.02); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
 }
 
 /* Panel Header with close button */
 .panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.5rem;
   /* TODO: Add panel header styles */
   /* HINT: Use display, justify-content, align-items, margin-bottom, border-bottom, and padding-bottom */
 }
 
 .panel-close {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.3s ease, transform 0.2s ease;
   /* TODO: Add panel close button styles */
   /* HINT: Use background, border, font-size, cursor, color, and transition */
 }
 
 .panel-close:hover {
+  color: #000;
+  transform: scale(1.1);
   /* TODO: Add hover styles for panel close button */
   /* HINT: Use color and transform */
 }
 
 /* Pull tab that appears on the left edge when panel is closed */
 .panel-pull-tab {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-100%, -50%);
+  background-color: #333;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: padding-right 0.3s ease, background-color 0.3s ease;
   /* TODO: Add panel pull tab styles */
   /* HINT: Use position, top, left, transform, background-color, color, padding, border-radius, cursor, box-shadow, z-index, display, align-items, justify-content, and transition */
 }
 
 .panel-pull-tab:hover {
+  padding-right: 1.5rem;
+  background-color: #444;
   /* TODO: Add hover styles for panel pull tab */
   /* HINT: Use padding-right and background-color */
 }
 
 /* Customization Panel */
 .customization-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100%;
+  background-color: #fff;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  overflow-y: auto;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 999;
   /* TODO: Add customization panel styles */
   /* HINT: Use position, top, left, width, height, background-color, box-shadow, padding, overflow-y, transform, transition, and z-index */
 }
 
 .customization-panel.open {
+  transform: translateX(0);
   /* TODO: Add styles for open customization panel */
   /* HINT: Use transform */
 }
 
 .panel-toggle {
+  position: absolute;
+  top: 1rem;
+  right: -2.5rem;
+  z-index: 1000;
+  padding: 0.4rem 0.6rem;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
   /* TODO: Add panel toggle styles */
   /* HINT: Use position, top, right, z-index, padding, background-color, color, border, border-radius, and cursor */
 }
 
 .color-option {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0.4rem;
+  cursor: pointer;
+  border: 2px solid transparent;
   /* TODO: Add color option styles */
   /* HINT: Use width, height, border-radius, display, margin, cursor, and border */
 }
 
 .color-option.active {
+  border-color: #000;
   /* TODO: Add active color option styles */
   /* HINT: Use border-color */
 }
 
 /* Interactive Widgets */
 .interactive-widgets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
   /* TODO: Add interactive widgets container styles */
   /* HINT: Use display, grid-template-columns, gap, and margin-bottom */
 }
 
 .widget {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
   /* TODO: Add widget styles */
   /* HINT: Use background-color, border-radius, box-shadow, padding, display, and transition */
 }
 
 .widget:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   /* TODO: Add hover styles for widgets */
   /* HINT: Use transform and box-shadow */
 }
 
 .widget i {
+  font-size: 1.5rem;
+  color: #333;
+  margin-right: 0.6rem;
   /* TODO: Add widget icon styles */
   /* HINT: Use font-size, color, and margin-right */
 }
 
 .widget-content {
+  flex: 1;
   /* TODO: Add widget content styles */
   /* HINT: Use flex property */
 }
 
 .widget h3 {
+  margin-top: 0;
+  margin-bottom: 0.3rem;
+  color: #222;
+  font-size: 1.1rem;
   /* TODO: Add widget heading styles */
   /* HINT: Use margin-top, margin-bottom, color, and font-size */
 }
@@ -855,21 +1397,26 @@ input:checked + .slider-round:before {
   /* HINT: Adjust component-grid, btn-group, nav, and tab-header */
 
   .component-grid {
+    grid-template-columns: 1fr;
     /* Change grid to single column */
   }
 
   .btn-group {
+    flex-direction: column;
     /* Stack buttons vertically */
   }
 
   .nav {
+    flex-direction: column;
     /* Make nav items stack vertically */
   }
 
   .tab-header {
+    flex-direction: column;
     /* Make tab links stack vertically */
   }
 }
+
 
 /* ========== PRESERVED WIDGET STYLES ========== */
 
